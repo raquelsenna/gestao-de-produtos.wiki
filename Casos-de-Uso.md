@@ -31,5 +31,7 @@
 - Editar fornecedor
 - Excluir fornecedor
 
-# Diagrama de classes
-![diagrama-de-classes](https://github.com/user-attachments/assets/7d25719a-7945-4701-a0dc-6edb049b46d1)
+# Diagrama de Casos de Usos
+![diagrama_casos_de_uso drawio](https://github.com/user-attachments/assets/73fd60c1-209d-4a99-8fe2-b2e00602675d)
+
+
