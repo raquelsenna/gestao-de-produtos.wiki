@@ -1,5 +1,5 @@
 # Identificação dos Atores
-- **Administrador**:Possui acesso total ao sistema, podendo cadastrar, editar e excluir produtos, categorias, fornecedores e vendas.
+- **Administrador**: Possui acesso total ao sistema, podendo cadastrar, editar e excluir produtos, categorias, fornecedores e vendas.
 - **Funcionário**: Possui acesso limitado, podendo visualizar os produtos, categorias, fornecedores e vendas, mas só pode cadastrar novas vendas.
 - **Sistemas externos**: 
     - **Banco de Dados**: Armazena todas as informações do sistema.
@@ -31,7 +31,7 @@
 - Editar fornecedor
 - Excluir fornecedor
 
-# Diagrama de Casos de Usos
+# Diagrama de Casos de Uso
 ![diagrama_casos_de_uso drawio](https://github.com/user-attachments/assets/73fd60c1-209d-4a99-8fe2-b2e00602675d)
 
 
