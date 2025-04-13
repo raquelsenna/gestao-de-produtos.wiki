@@ -2,7 +2,57 @@
 
 O banco de dados armazena todas as informações necessárias para o funcionamento do Sistema de Gestão de Produtos, incluindo produtos, categorias, fornecedores e vendas.
 
-# Modelo de Dados (DER - Diagrama Entidade Relacionamento)
+### Modelo Entidade-Relacionamento (MER)
+
+O sistema foi modelado a partir de quatro entidades principais: **Produto**, **Categoria**, **Fornecedor** e **Venda**, com seus respectivos atributos e relacionamentos.
+
+#### 🔸 Entidades e Atributos
+
+- **Produto**
+  - id_produto (PK)
+  - nome
+  - valor
+  - quantidade
+  - id_categoria (FK)
+  - id_fornecedor (FK)
+
+- **Categoria**
+  - id_categoria (PK)
+  - nome_categoria
+
+- **Fornecedor**
+  - id_fornecedor (PK)
+  - nome
+  - email
+  - telefone
+
+- **Venda**
+  - id_venda (PK)
+  - id_produto (FK)
+  - quantidade
+  - 
+
+#### 🔗 Relacionamentos e Cardinalidades
+
+- **Categoria 1:N Produto**  
+  Uma categoria pode conter vários produtos, mas cada produto pertence a uma única categoria.
+
+- **Fornecedor 1:N Produto**  
+  Um fornecedor pode fornecer vários produtos, mas cada produto tem apenas um fornecedor.
+
+- **Produto 1:N Venda**  
+  Um produto pode estar presente em várias vendas, mas cada venda se refere a um único produto.
+
+---
+
+### 📊 Diagrama Entidade-Relacionamento (DER)
+
+Abaixo está o DER com as relações entre as tabelas, suas chaves primárias (PK), estrangeiras (FK) e cardinalidades:
+
+![Diagrama Entidade Relacionamento]
+("C:\Users\raque\OneDrive\Documentos\projetos-python\cadastro-produtos\docs\diagrama-entidade-relacionamento.svg")
+
+---
 
 # Estrutura das Tabelas
 ### Tabela: `produtos`
