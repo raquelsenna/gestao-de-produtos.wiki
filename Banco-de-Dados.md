@@ -2,11 +2,13 @@
 
 O banco de dados armazena todas as informações necessárias para o funcionamento do Sistema de Gestão de Produtos, incluindo produtos, categorias, fornecedores e vendas.
 
-### Modelo Entidade-Relacionamento (MER)
+# Modelagem de Dados
+
+## Modelo Entidade-Relacionamento (MER)
 
 O sistema foi modelado a partir de quatro entidades principais: **Produto**, **Categoria**, **Fornecedor** e **Venda**, com seus respectivos atributos e relacionamentos.
 
-#### 🔸 Entidades e Atributos
+### 🔸 Entidades e Atributos
 
 - **Produto**
   - id_produto (PK)
@@ -18,7 +20,7 @@ O sistema foi modelado a partir de quatro entidades principais: **Produto**, **C
 
 - **Categoria**
   - id_categoria (PK)
-  - nome_categoria
+  - nome
 
 - **Fornecedor**
   - id_fornecedor (PK)
@@ -28,11 +30,12 @@ O sistema foi modelado a partir de quatro entidades principais: **Produto**, **C
 
 - **Venda**
   - id_venda (PK)
+  - data_venda
   - id_produto (FK)
   - quantidade
-  - 
+  - valor_total
 
-#### 🔗 Relacionamentos e Cardinalidades
+### Relacionamentos e Cardinalidades
 
 - **Categoria 1:N Produto**  
   Uma categoria pode conter vários produtos, mas cada produto pertence a uma única categoria.
@@ -43,16 +46,13 @@ O sistema foi modelado a partir de quatro entidades principais: **Produto**, **C
 - **Produto 1:N Venda**  
   Um produto pode estar presente em várias vendas, mas cada venda se refere a um único produto.
 
----
-
-### 📊 Diagrama Entidade-Relacionamento (DER)
+## Diagrama Entidade-Relacionamento (DER)
 
 Abaixo está o DER com as relações entre as tabelas, suas chaves primárias (PK), estrangeiras (FK) e cardinalidades:
 
-![Diagrama Entidade Relacionamento]
-("C:\Users\raque\OneDrive\Documentos\projetos-python\cadastro-produtos\docs\diagrama-entidade-relacionamento.svg")
+![diagrama-entidade-relacionamento](https://github.com/user-attachments/assets/4422a2f1-a52f-4332-bd4a-c381dcdb7655)
+")
 
----
 
 # Estrutura das Tabelas
 ### Tabela: `produtos`
