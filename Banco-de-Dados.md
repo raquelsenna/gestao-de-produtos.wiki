@@ -8,7 +8,7 @@ O banco de dados armazena todas as informações necessárias para o funcionamen
 
 O sistema foi modelado a partir de quatro entidades principais: **Produto**, **Categoria**, **Fornecedor** e **Venda**, com seus respectivos atributos e relacionamentos.
 
-### 🔸 Entidades e Atributos
+### Entidades e Atributos
 
 - **Produto**
   - id_produto (PK)
